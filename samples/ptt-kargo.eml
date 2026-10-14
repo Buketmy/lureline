@@ -1,0 +1,40 @@
+Received: from mail.sender.example (unknown [198.51.100.23]) by
+ mx.alici.example with ESMTP id 4Bx9; Mon, 14 Sep 2026 09:21:00 +0300
+Authentication-Results: mx.alici.example; spf=softfail
+ smtp.mailfrom=ptt-kargo-takip.example; dkim=none; dmarc=fail
+ header.from=ptt-kargo-takip.example
+From: PTT Kargo <bilgi@ptt-kargo-takip.example>
+To: ayse.kaya@posta.example
+Subject: Kargonuz teslim edilemedi: adres bilginiz eksik
+Date: Mon, 14 Sep 2026 09:21:00 +0300
+Message-ID: <a81f@ptt-kargo-takip.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1586600117103147143=="
+
+--===============1586600117103147143==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n m=C3=BC=C5=9Fterimiz, g=C3=B6nderiniz adres bilginiz eksik oldu=C4=
+=9Fu i=C3=A7in teslim edilemedi.
+
+--===============1586600117103147143==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial">
+<p>Say=C4=B1n m=C3=BC=C5=9Fterimiz,</p>
+<p>RR 4410 8823 TR numaral=C4=B1 g=C3=B6nderiniz <b>adres bilginiz eksik</b> =
+oldu=C4=9Fu i=C3=A7in teslim edilemedi.
+24 saat i=C3=A7inde bilgilerinizi g=C3=BCncellemezseniz g=C3=B6nderiniz iade =
+edilecektir.</p>
+<p>Yeniden g=C3=B6nderim i=C3=A7in 12,90 TL hizmet bedeli kart bilgileriniz i=
+le tahsil edilecektir.</p>
+<p><a href=3D"http://ptt-teslimat.example/odeme?id=3D88213">https://www.ptt.g=
+ov.tr/gonderi-takip</a></p>
+<p>PTT A.=C5=9E.</p>
+</body></html>
+
+--===============1586600117103147143==--

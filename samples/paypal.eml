@@ -1,0 +1,40 @@
+Return-Path: <bounce@bulk-sender.example>
+Received: from mail.sender.example (unknown [198.51.100.23]) by
+ mx.alici.example with ESMTP id 4Bx9; Sun, 20 Sep 2026 22:47:00 +0300
+Authentication-Results: mx.alici.example; spf=pass
+ smtp.mailfrom=mailer-notify.example; dkim=pass
+ header.d=mailer-notify.example; dmarc=fail header.from=mailer-notify.example
+From: "service@paypal.com" <alert@mailer-notify.example>
+To: john.miller@mail.example
+Reply-To: paypal.resolution.center@outlook.com
+Subject: Your account has been limited
+Date: Sun, 20 Sep 2026 22:47:00 +0300
+Message-ID: <0091@mailer-notify.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2430777075368135575=="
+
+--===============2430777075368135575==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+We noticed unusual activity.
+
+--===============2430777075368135575==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Dear customer,</p>
+<p>We noticed unusual activity on your account. Your account will be suspende=
+d within 24 hours
+unless you verify your account and confirm your identity.</p>
+<p><a href=3D"http://192.0.2.44/paypal/signin">https://www.paypal.com/signin<=
+/a></p>
+<p>Or use this link: <a href=3D"https://paypal.com@secure-check.example/verif=
+y">paypal.com/verify</a></p>
+<p>PayPal Security Team</p>
+</body></html>
+
+--===============2430777075368135575==--

@@ -1,0 +1,43 @@
+Received: from mail.sender.example (unknown [198.51.100.23]) by
+ mx.alici.example with ESMTP id 4Bx9; Fri, 18 Sep 2026 14:02:00 +0300
+From: e-Devlet =?utf-8?q?Kap=C4=B1s=C4=B1?= <bildirim@turkiye-gov-tr.example>
+To: mehmet.demir@posta.example
+Reply-To: edevlet.destek.birimi@gmail.com
+Subject: =?utf-8?b?QWTEsW7EsXphIHRhbsSxbWzEsQ==?= 2.340,00 TL vergi iadesi
+Date: Fri, 18 Sep 2026 14:02:00 +0300
+Message-ID: <77c2@turkiye-gov-tr.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4234854557076112826=="
+
+--===============4234854557076112826==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Vergi iadeniz hazır.
+
+--===============4234854557076112826==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Say=C4=B1n vatanda=C5=9F=C4=B1m=C4=B1z,</p>
+<p>Gelir =C4=B0daresi Ba=C5=9Fkanl=C4=B1=C4=9F=C4=B1 kay=C4=B1tlar=C4=B1na g=
+=C3=B6re ad=C4=B1n=C4=B1za <b>2.340,00 TL</b> vergi iadesi tan=C4=B1mlanm=C4=
+=B1=C5=9Ft=C4=B1r.
+=C4=B0adenin hesab=C4=B1n=C4=B1za aktar=C4=B1lmas=C4=B1 i=C3=A7in son g=C3=BC=
+n bug=C3=BCnd=C3=BCr.</p>
+<p>T.C. kimlik numaran=C4=B1z ve e-Devlet =C5=9Fifreniz ile giri=C5=9F yapara=
+k banka bilgilerinizi onaylay=C4=B1n=C4=B1z.</p>
+<p><a href=3D"http://edevlet-giris.example/giris">e-Devlet ile Giri=C5=9F Yap=
+</a></p>
+<div style=3D"display:none">bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi b=
+ilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi =
+bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi=
+ bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilg=
+i bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bilgi bil=
+gi </div>
+</body></html>
+
+--===============4234854557076112826==--

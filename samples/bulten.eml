@@ -1,0 +1,39 @@
+Received: from mail.sender.example (unknown [198.51.100.23]) by
+ mx.alici.example with ESMTP id 4Bx9; Tue, 01 Sep 2026 10:00:00 +0300
+Authentication-Results: mx.alici.example; spf=pass
+ smtp.mailfrom=kitapkulubu.example; dkim=pass header.d=kitapkulubu.example;
+ dmarc=pass
+From: Kitap =?utf-8?q?Kul=C3=BCb=C3=BC?= <bulten@kitapkulubu.example>
+To: ayse.kaya@posta.example
+Subject: =?utf-8?q?Eyl=C3=BCl?= okuma listesi
+Date: Tue, 01 Sep 2026 10:00:00 +0300
+Message-ID: <eylul-2026@kitapkulubu.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2548710769801829027=="
+
+--===============2548710769801829027==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Merhaba Ayşe,
+
+Eylül listemiz hazır: https://kitapkulubu.example/eylul
+
+Kitap Kulübü
+
+--===============2548710769801829027==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Merhaba Ay=C5=9Fe,</p>
+<p>Eyl=C3=BCl okuma listemiz haz=C4=B1r. Bu ay =C3=BC=C3=A7 roman ve bir dene=
+me kitab=C4=B1 se=C3=A7tik.</p>
+<p><a href=3D"https://kitapkulubu.example/eylul">Listeyi g=C3=B6r</a></p>
+<p><a href=3D"https://kitapkulubu.example/abonelik">Abonelikten =C3=A7=C4=B1k=
+</a></p>
+</body></html>
+
+--===============2548710769801829027==--

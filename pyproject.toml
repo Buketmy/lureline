@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lureline"
+version = "0.1.0"
+description = "Checks a suspicious e-mail (.eml) for phishing signs and gives it a score"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Buket Akdemir"}]
+keywords = ["phishing", "email", "eml", "security"]
+
+[project.scripts]
+lureline = "lureline.cli:main"
+
+[tool.setuptools]
+packages = ["lureline"]
